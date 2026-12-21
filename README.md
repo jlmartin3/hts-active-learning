@@ -1,3 +1,7 @@
+
+##
+![](main-figure.png)
+
 # HTS Active Learning
 
 A machine-learning framework for evaluating active-learning strategies in high-throughput screening (HTS), with an emphasis on compound selection efficiency and generalization to chemically distinct compounds.
