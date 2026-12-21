@@ -1,0 +1,12 @@
+Dataset generated from primary assay AID 651821.
+Duplicate compounds were merged using consensus activity.
+No confirmatory assay or train-validation split was used.
+Primary - Compounds before preprocessing: 369243
+Primary - Actives before preprocessing: 4670
+Primary - Invalid SMILES removed: 0
+Primary - Standardization failures: 0
+Primary - Duplicate compounds removed: 676
+Primary - Compounds after preprocessing: 368565
+Primary - Actives after preprocessing: 4653
+Primary - Compounds removed during preprocessing: 678
+Primary - Actives removed during preprocessing: 17
