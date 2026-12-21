@@ -229,6 +229,28 @@ The scaffold-split experiment described above uses 10 active-learning steps, a b
 
 On the development workstation, this configuration required approximately three hours to complete. Runtime will vary depending on hardware and software configuration.
 
+
+## Hardware and Software Environment
+
+Experiments were conducted on a local workstation with the following configuration:
+
+| Component | Specification |
+|---|---|
+| CPU | Intel Xeon W-2135 @ 3.70 GHz |
+| CPU Cores / Threads | 6 cores / 12 threads |
+| Memory | 64 GB RAM |
+| GPU | NVIDIA GeForce RTX 3070 |
+| GPU Memory | 8 GB VRAM |
+| GPU Driver | NVIDIA 580.196.07 |
+| CUDA Driver Compatibility | CUDA 13.0 |
+| Operating System | Ubuntu 26.04.1 LTS |
+| Linux Kernel | 7.0.0-48-generic |
+| Python | 3.8.20 |
+| Conda | 26.1.1 |
+
+The scaffold-split active-learning experiments (10 iterations, batch size of 1,400 compounds, and 10 replicates) required approximately 3 hours on this workstation. Actual runtime will vary depending on hardware and software configuration.
+ 
+
 ## Acknowledgments
 
 This project builds substantially on the work of Joshua Hesse and his [DataValuationPlatform](https://github.com/JoshuaHesse/DataValuationPlatform). The original platform provided the foundation for the active-learning infrastructure adapted and extended here.
